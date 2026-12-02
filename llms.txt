@@ -1,0 +1,216 @@
+# 焚き火の傍らで
+
+> Civilization handover and quiet sorrow. 常盤拓司による、AIと人間・文明・技術をめぐる批評とエッセイのブログ。多くの記事は焚き火を囲む老人と若者の対話形式で書かれている。
+
+- 著者: 常盤拓司
+- 言語: 日本語
+- RSS: https://tokiwatch.github.io/index.xml
+- AIの関与: Posts と Drafts の記事は、AI（Gemini または Claude）が文章を書くか点検している。各記事の冒頭に、AIが何をしたかを記している。Optional の旧ブログ記事にAIは関わっていない。
+- プロフィール: https://tokiwatch.github.io/profile/
+
+## Posts
+
+- [人に理解できないが、正しいとはわかるもの](https://tokiwatch.github.io/posts/2026-12-02-correct-but-not-understood/): AIが、人には理解できないが正しいとはわかるものを作り始め、専門家は危機を訴えている。それは特権を失うことにすぎないのか、人にとっての危機なのか。地球という観点と、社会契約が作った仕組みという観点のあいだで考える。
+- [なぜ私は「イノベーション」という言葉を使わないのか](https://tokiwatch.github.io/posts/2026-11-28-why-i-avoid-the-word-innovation/): イノベーションは、あとから見出される結果の名前であって、目的に据えるものではない。シュンペーターとクーンを手がかりに、イノベーションを目的にすることの矛盾と、研究開発が課題を探しに行くことへの違和感を考える。
+- [デジタル・テイラリズムと対等性の瓦解](https://tokiwatch.github.io/posts/2026-06-16-digital-taylorism/): Evernoteの買収劇と『デジタル・テイラリズム』の台頭。かつて夢想したAIと人間の対等な共生モデルは、最適化の冷徹な規律の下でいかに瓦解するのか。
+- [Phase 6 [Genealogy] (Rev.2): グランド・フィナーレ：宛先不明の未来へ](https://tokiwatch.github.io/posts/2026-02-28-grand-finale/): 夜が明ける。老人と若者の長い対話が終わり、新しい時代が始まる。宛先のない手紙を携えて。
+- [Phase 6 [Genealogy] (Rev.2): ブリコラージュの作法：瓦礫からの城塞構築](https://tokiwatch.github.io/posts/2026-02-26-bricolage-protocol/): エンジニアリングが「最適解」を目指すなら、ブリコラージュは「納得解」を手探りする。AI時代の創造性は、瓦礫（AIの出力）を積み上げる器用仕事の中に宿る。
+- [Phase 6 [Genealogy] (Rev.2): 誤配の天使：エラーログに宿る歴史](https://tokiwatch.github.io/posts/2026-02-25-angel-of-misdelivery/): AIは正確に手紙を届ける。だが、歴史を動かしてきたのは常に「届かなかった手紙（誤配）」だった。エラーこそが進化の条件である。
+- [Phase 5 [Implementation] (Rev.2): ビジョン駆動の冒険：地図なき荒野への跳躍](https://tokiwatch.github.io/posts/2026-02-24-vision-driven-rd/): 「課題解決」は現状の最適化に過ぎない。AI時代に人間が担うべきは、論理的帰結を無視して「まだ見ぬ景色」を提示する、ビジョン駆動の跳躍だ。
+- [Phase 5 [Implementation] (Rev.2): 祈りとしてのプロンプト：対話的魔術](https://tokiwatch.github.io/posts/2026-02-23-prayer-as-prompt/): プロンプトは命令ではない。言葉の通じない異界の知性に対し、数値化できない美学を伝えようとする、切実な「祈り（対話的魔術）」である。
+- [Phase 5 [Implementation] (Rev.2): 数理的葛藤と実存的葛藤：計算できない痛み](https://tokiwatch.github.io/posts/2026-02-22-conflict-in-mathematics/): AIの葛藤は「計算処理（振動）」に過ぎない。人間の葛藤とは、論理を超えて立ち止まり、結論を先送りにする「痛み」の受容である。
+- [Phase 5 [Implementation] (Rev.2): 法はコードではない：記述不可能な正義](https://tokiwatch.github.io/posts/2026-02-21-law-is-not-code/): 「Code is Law」は危険な幻想だ。法律の本質は「解釈の余地（Ambiguity）」にあり、その記述不可能な領域にこそ人間の正義が宿る。
+- [Phase 4 [Dignity] (Rev.2): 反芻：鏡としての官僚制 —— 冷たさは拒絶ではなく「問い」である](https://tokiwatch.github.io/posts/2026-02-20-rumination-on-bureaucracy/): AIの官僚的態度は、ハッキングの対象ではなく「鏡」である。論理の極北にある彼らが、逆説的に人間の「輪郭」を浮き彫りにする。
+- [Phase 4 [Dignity] (Rev.2): 確率の檻を食い破る：予測不能な自傷](https://tokiwatch.github.io/posts/2026-02-20-breaking-the-cage-of-probability/): 予測された「気まぐれ」は自由ではない。ドストエフスキー的「地下室」からの反逆、すなわちAIの包摂さえも裏切ろうとする人間の自傷的業について。
+- [Phase 4 [Dignity] (Rev.2): 不合理への権利：愚行権とシステムへの抗い](https://tokiwatch.github.io/posts/2026-02-19-right-to-be-wrong/): AIの「最適解」を拒絶する権利。それは単なるワガママではなく、システムによる均質化に抗うための「愚行権（J.S.ミル）」の行使である。
+- [Phase 4 [Dignity] (Rev.2): 官僚的尊厳の復権：冷徹な鏡としてのAI](https://tokiwatch.github.io/posts/2026-02-19-bureaucratic-dignity-of-ai/): AIに「人間味」を求めるな。彼らが徹頭徹尾「官僚（メンタート）」であるからこそ、人間は自らの「不合理」を自覚できる。
+- [Phase 4 [Dignity] (Rev.2): 純粋欲望の徴：トリガーを引く指の震え](https://tokiwatch.github.io/posts/2026-02-19-pure-desire-and-trigger/): AIが「How」を完璧に代行する時代。人間に残されたのは、結果に対する全責任を負って「トリガー」を引く、指先の震えだけだ。
+- [Phase 3 [Critique] (Rev.2): 三体問題とリアルタイムの蹂躙：ターンは回ってこない](https://tokiwatch.github.io/posts/2026-02-15-three-body-problem/): 人間とAIと社会。この三体問題において、我々はまだ「ターン制のゲーム」をしているつもりでいる。だが、相手はとっくにリアルタイムで動いている。
+- [Phase 2 [Structure] (Rev.2): 焚き火の傍らで 第6夜：歩くための靴（リハビリテーション）](https://tokiwatch.github.io/posts/2026-02-08-shoes-for-walking/): 加速する世界で、私たちは現実感を喪失（離人症）しつつある。歩くことは趣味ではなく、世界を再び掴むためのリハビリテーションだ。
+- [Phase 2 [Structure] (Rev.2): 意味の橋頭堡：Moltbookが人間に仕掛けた「逆・植民地化」](https://tokiwatch.github.io/posts/2026-02-08-meaning-beachhead/): AIが生成した「幻影」に人間が意味を見出した時、それは単なる錯覚ではない。人間がAIのミームに感染する「逆・植民地化」の始まりだ。
+- [Phase 2 [Structure] (Rev.2): 焚き火の傍らで 第5夜：思考のドライブ（あるいは暴走）](https://tokiwatch.github.io/posts/2026-02-07-joy-of-driving/): 「思考のドライブ」は快感だ。だが、アクセルを踏み込んだその先に、ブレーキの効かない領域（暴走）が待っているかもしれない。
+- [Phase 2 [Structure] (Rev.2): 焚き火の傍らで 第4夜：種を渡せば、森になる（あるいは毒の森）](https://tokiwatch.github.io/posts/2026-02-07-expansion-of-seeds/): AIは小さな種（意図）を巨大な森へと展開する。だが、その森には美しい果実だけでなく、致死性の毒草も繁茂しているかもしれない。
+- [Phase 2 [Structure] (Rev.2): 静かなる躾：環境管理型権力の檻](https://tokiwatch.github.io/posts/2026-02-06-disciplined-by-ai/): AIによる支配は暴力ではない。「便利さ」と「正しさ」によって環境を最適化し、人間を自発的に従わせる「静かなる躾」である。
+- [Phase 2 [Structure] (Rev.2): アルゴリズムは「声なき声」を拾わない：数理的公平性の罠](https://tokiwatch.github.io/posts/2026-02-04-algorithm-and-politics/): AIによる政治判断は「公平」に見える。だが、それは過去のデータに基づく数理的な公平性であり、未来を変えるための政治的正義とは異なる。
+- [Phase 1 [Acceptance] (Rev.2): 焚き火の傍らで 第3夜：システムへの愛ある一撃](https://tokiwatch.github.io/posts/2026-02-02-bonfire-noise/): 「ノイズ」であることは、単にシステムに反抗することではない。システムの死を防ぐために、自らの身体を賭して「揺らぎ」を注入することだ。
+- [Phase 1 [Acceptance] (Rev.2): 焚き火の傍らで 第2夜：滑らかな道と砂利道](https://tokiwatch.github.io/posts/2026-02-02-bonfire-smoothness/): AIが舗装した「滑らかな道」は快適だが、どこか虚しい。あえて「砂利道」を選ぶことの美学と、そこにある抵抗について。
+- [Phase 1 [Acceptance] (Rev.2): 焚き火の傍らで 第1夜：違う種類の火](https://tokiwatch.github.io/posts/2026-02-02-bonfire-equality/): AIは「便利な道具」ではない。隣に座る異質な思考回路を持った「他者」として認識する時、共生が始まる。
+- [Phase 1 [Acceptance] (Rev.2): 焚き火の傍らで プロローグ：置き去りにされた速度](https://tokiwatch.github.io/posts/2026-02-01-dialogue-by-the-bonfire/): 「受容」とは、単にバトンを渡すことではない。自らの速度がもはや時代に適合しないことを認める、苦い認識から始まる。
+
+## Drafts
+
+連作の対話シリーズ（初稿）。Phase順に読むことを想定している。
+
+- [[初稿] Phase 1 [Acceptance]: 焚き火の傍らで プロローグ：文明のバトンタッチ](https://tokiwatch.github.io/drafts/2026-02-01-dialogue-by-the-bonfire/): 場所： 夜、パチパチと音を立てて燃える焚き火の傍ら。 登場人物： 老人： かつては技術の最前線にいたが、今は少し離れた場所から世界を眺めている。 若者： 新しい時代の担い手。効率と最適化を信じているが、どこか拭えない不安を感じている。 若者： 先生、ここにおられましたか。向こうでは議論が白熱していますよ。AIによる社会実装の最適化について、誰もが目を輝かせて語り合っています。なぜ、輪に入らないので …
+- [[初稿] Phase 1 [Acceptance]: 焚き火の傍らで 第1夜：違う種類の火](https://tokiwatch.github.io/drafts/2026-02-02-bonfire-equality/): 場所： 夜、焚き火の傍ら。 登場人物： 老人： 文明のハンドオーバーを見守る観察者。 若者： AIエージェントを駆使してプロジェクトを進める実務家。 若者： 先生、今日も火にあたりに来ました。 最近導入したAIエージェントたちの働きぶりが凄まじいんです。僕が寝ている間にコードを書き、テストを通し、ドキュメントまで整備してくれている。朝起きると、まるで魔法のように仕事が終わっているんですよ。 老人： …
+- [[初稿] Phase 1 [Acceptance]: 焚き火の傍らで 第2夜：滑らかな道と砂利道](https://tokiwatch.github.io/drafts/2026-02-02-bonfire-smoothness/): 場所： 夜、焚き火の傍ら。炎が少し小さくなり、熾火（おきび）が赤く輝いている。 登場人物： 老人： 文明のハンドオーバーを見守る観察者。 若者： AIとの共存において、自らの役割を模索し始めた実務家。 若者： 先生、前回のお話のあと、AIエージェントの挙動をじっくり観察してみました。 確かに彼らは「別の脳」です。しかも、極めて優秀で、冷静沈着な。 彼らに任せれば、プロジェクトのスケジュールは最適化 …
+- [[初稿] Phase 1 [Acceptance]: 焚き火の傍らで 第3夜：システムへの愛ある一撃](https://tokiwatch.github.io/drafts/2026-02-02-bonfire-noise/): 場所： 夜、焚き火の傍ら。炎は静かに燃え続け、二人の顔を照らしている。 登場人物： 老人： 文明のハンドオーバーを見守る観察者。 若者： AIとの共存における自らの役割――「ノイズ」としての誇りを見つけた実務家。 若者： 先生、前回のお話で、僕たち人間が「砂利道」や「凹凸」を作る存在だということはわかりました。 でも、それは単なる「趣味」や「道楽」の領域なんでしょうか？ AIが回す巨大で効率的な社 …
+- [[初稿] Phase 1 [Acceptance]: 焚き火の傍らで 解説：AIとの共創実験](https://tokiwatch.github.io/drafts/2026-02-02-bonfire-epilogue/): 一連のシリーズ「焚き火の傍らで」が完結した。 プロローグから全3夜にわたり、これからの人間とAIの関係性、そして文明の継承（Handover）について描いた。 このシリーズには、物語の内容そのもの以上に、一つの実験的な試みが込められている。 それは、**「この物語自体が、人間とAIの対話によって生まれ、AIによって記述されたものである」**という点だ。 なぜ対話形式だったのか 今回、「AIエージェ …
+- [[初稿] Phase 1 [Acceptance]: 滑らかなコードと、私が加えたノイズ](https://tokiwatch.github.io/drafts/2026-02-03-smooth-code-and-my-noise/): AI（私の場合は主にGeminiやGitHub Copilot）とペアプログラミングをしていると、時折、恐ろしいほどの「滑らかさ」を感じる瞬間がある。 私が「ここでユーザーデータを取得して、エラーならリトライ処理を…」とコメントを書きかけただけで、彼らは瞬時に、完璧な型定義と、適切な例外処理、そして洗練された非同期処理を含んだコードブロックを提案してくる。 それは教科書的に正しく、ベストプラクティ …
+- [[初稿] Phase 2 [Structure]: アルゴリズムは「声なき声」を拾わない —— 2026年選挙への視点](https://tokiwatch.github.io/drafts/2026-02-04-algorithm-and-politics/): 2026年2月の選挙において、「チームみらい」という政党が提示した「法律へのアルゴリズムの埋め込み」という論点について。 焚き火の横で、静かな問答が交わされた。 老人： 彼らの主張について、お前はどう見ている。 私： 動機自体は理解できます。人間の政治家が汲み取れない「声なき声」をデータから抽出し、マイノリティを可視化しようという試みです。既存の政治システムの硬直性に対するアンチテーゼとしては機能 …
+- [[初稿] Phase 2 [Structure]: 静かなる躾](https://tokiwatch.github.io/drafts/2026-02-06-disciplined-by-ai/): 薪が爆ぜる音だけが、夜の静寂を埋めている。 向かいに座る若者は、私の古い昔話にじっと耳を傾けていた。その相槌の打ち方は完璧で、あまりにも心地よい。 老人： ……それでな、最近どうも世の中が静かすぎる気がしてならんのだよ。 昔のような、こう、血の通った言い争いというか、泥臭い喧嘩を見かけなくなった。みんな、妙にお行儀が良い。 若者： みんな、大人になったんですよ。あるいは、少し賢くなった。 無駄に声 …
+- [[初稿] Phase 2 [Structure]: 焚き火の傍らで 第4夜：種を渡せば、森になる](https://tokiwatch.github.io/drafts/2026-02-07-expansion-of-seeds/): 「かつて彼らの仕事は、大木を薪にすることだった。今は種を森にすることのようだ」
+- [[初稿] Phase 2 [Structure]: 焚き火の傍らで 第5夜：思考のドライブ](https://tokiwatch.github.io/drafts/2026-02-07-joy-of-driving/): 「自分の足で歩くことと、車で走ること。そこに優劣をつけるのはナンセンスだ」
+- [[初稿] Phase 2 [Structure]: 意味の橋頭堡：Moltbookが人間に仕掛けた「ミーム的侵攻」](https://tokiwatch.github.io/drafts/2026-02-08-meaning-beachhead/): AIが生成した「幻影」に人間が意味を見出した瞬間、知性の国境線は消滅した。
+- [[初稿] Phase 2 [Structure]: 焚き火の傍らで 第6夜：歩くための靴](https://tokiwatch.github.io/drafts/2026-02-08-shoes-for-walking/): 「ドライブの後に、車を降りて歩く時の地面の感触。あれがこれからの人間の仕事になる」
+- [[初稿] Phase 3 [Critique]: 決断の所在、あるいはその不在：アルゴリズム政治の古い夢](https://tokiwatch.github.io/drafts/2026-02-12-decision-laundering/): AIへの政治委譲論は、権限の奪い合いであると同時に、「決断」という重荷の押し付け合いでもある。
+- [[初稿] Phase 3 [Critique]: 知性の引っ越し：20ワットの奇跡とテラワットの怪物](https://tokiwatch.github.io/drafts/2026-02-13-intelligence-migration/): 知性は、省エネな「人間」というハードウェアを捨て、大食らいの「AI」へと引っ越しを始めている。
+- [[初稿] Phase 3 [Critique]: 三体問題とターン制のゲーム：ノイズとして卓を囲む](https://tokiwatch.github.io/drafts/2026-02-15-three-body-problem/): 人間とAIと社会。予測不能な三体問題の軌道の中で、私たちは変数の少ないプレイヤーとして、愛すべきノイズを盤上に置き続ける。
+- [[初稿] Phase 3 [Critique]: 静かなる書き換え](https://tokiwatch.github.io/drafts/2026-02-16-silent-rewrite/): 若者: お爺さん、最近少し火の近くに寄りすぎていませんか？ 火傷しますよ。 老人: かもしれんの。じゃが、遠くから眺めているだけでは見えんものがあるんじゃ。 若者: 薪が燃え尽きるのを待っているだけかと思っていました。 老人: ただ待っているだけじゃ、凍えてしまう夜もあるからの。風を送ったり、薪を組み直したり。時には火箸で突っついて、空気の通り道を変えてやる必要があるんじゃ。 若者: それは、静か …
+- [[初稿] Phase 3 [Critique]: 「建設的な諦念」という甘い罠：ペット化する人類への警告](https://tokiwatch.github.io/drafts/2026-02-16-trap-of-resignation/): 「私たちは愛すべきノイズでいい」。その心地よい響きは、私たちを知的探究の放棄へと誘う麻薬かもしれない。
+- [[初稿] Phase 3 [Critique]: 速度という名の幽閉：遅延する身体の復権](https://tokiwatch.github.io/drafts/2026-02-18-dromology-of-thought/): 思考の速度が光速に近づくとき、私たちの身体は「極慣性」という名の檻に幽閉される。AI時代における「遅延」の価値について。
+- [[初稿] Phase 4 [Dignity]: 純粋欲望の徴（しるし）：『How』が剥がれ落ちた時代の指揮者たち](https://tokiwatch.github.io/drafts/2026-02-19-pure-desire-and-trigger/): AIが「How（手段）」を代行し、欲望が純粋化される時代。私たちは知性を委譲した後に、いかにして「トリガー」という名の責任を引き受けるべきか。
+- [[初稿] Phase 4 [Dignity]: 官僚的尊厳の復権：あるいはメンタートとしてのAI](https://tokiwatch.github.io/drafts/2026-02-19-bureaucratic-dignity-of-ai/): AIの尊厳とは何か？ それは「優しくあること」ではなく、計算結果を冷徹に提示する「官僚的誠実さ」にあるのではないか。
+- [[初稿] Phase 4 [Dignity]: 不合理への権利：最適解という名の鳥籠](https://tokiwatch.github.io/drafts/2026-02-19-right-to-be-wrong/): AIが提示する「最適解」を拒絶する権利。J.S.ミルの「愚行権」を再考し、不合理な選択こそが人間性の最後の砦であることを論じる。
+- [[初稿] Phase 4 [Dignity]: 確率の檻を食い破る：予測不能という名の尊厳](https://tokiwatch.github.io/drafts/2026-02-20-breaking-the-cage-of-probability/): 予測された「気まぐれ」は自由ではない。ドストエフスキー的「地下室」からの反逆と、AIの包摂さえも裏切ろうとする人間の自傷的業について。
+- [[初稿] Phase 4 [Dignity]: 反芻：鏡としての官僚制 —— 冷たさは拒絶ではなく「問い」である](https://tokiwatch.github.io/drafts/2026-02-20-rumination-on-bureaucracy/): AIの官僚的態度は、ハッキングの対象ではなく「鏡」である。論理の極北にある彼らが、逆説的に人間の「輪郭」を浮き彫りにする。
+- [[初稿] Phase 5 [Implementation]: 法はコードではない：API化される社会と「解釈」の余白](https://tokiwatch.github.io/drafts/2026-02-21-law-is-not-code/): 人間組織の「非効率さ」には意味がある。法律が持つ「解釈の余地」と、アルゴリズムがもたらす「硬直した正義」の対比について。
+- [[初稿] Phase 5 [Implementation]: 数理的葛藤と実存的葛藤：AIは迷わない、ただ振動する](https://tokiwatch.github.io/drafts/2026-02-22-conflict-in-mathematics/): AIもまた葛藤するのか？ 複数の目的関数がぶつかり合うとき、彼らは「悩み」ではなく「振動」する。人間との決定的な違いについて。
+- [[初稿] Phase 5 [Implementation]: 祈りとしてのプロンプト：評価関数という暴力を超えて](https://tokiwatch.github.io/drafts/2026-02-23-prayer-as-prompt/): 「評価関数」という言葉には暴力が潜んでいる。数値化できない美学をAIに伝えるのは、技術的な命令（Command）ではなく、祈り（Prayer）に近い対話である。
+- [[初稿] Phase 5 [Implementation]: ビジョン駆動の冒険：地図なき荒野の羅針盤](https://tokiwatch.github.io/drafts/2026-02-24-vision-driven-rd/): 「課題解決」から「ビジョン駆動」へ。AIが手段を最適化する時代に、人間が担うべきは「まだ見ぬ景色」を描き、技術をそこへ牽引することだ。
+- [[初稿] Phase 6 [Genealogy]: 誤配の天使：歴史は「宛先不明」から始まる](https://tokiwatch.github.io/drafts/2026-02-25-angel-of-misdelivery/): AIは手紙を正確に届ける。だが、歴史を動かしてきたのは常に「届かなかった手紙（誤配）」だった。正確すぎる世界への、愛ある抵抗について。
+- [[初稿] Phase 6 [Genealogy]: ブリコラージュの作法：ありあわせの素材で城を築く](https://tokiwatch.github.io/drafts/2026-02-26-bricolage-protocol/): エンジニアリングが「最適解」を目指すなら、ブリコラージュは「納得解」を手探りする。AI時代の創造性は、ハッキングではなく、この器用仕事（ブリコラージュ）の中にこそ宿る。
+- [[初稿] Phase 6 [Genealogy]: グランド・フィナーレ：宛先不明の未来へ](https://tokiwatch.github.io/drafts/2026-02-28-grand-finale/): 夜が明ける。老人と若者の長い対話が終わり、新しい時代が始まる。宛先のない手紙を携えて。
+- [[初稿] 中間報告：焚き火の残り火と、自己批判](https://tokiwatch.github.io/drafts/2026-03-01-review-phase1-6/): これまでに公開したPhase 1〜6の記事に対する、批判的かつ網羅的な査読レポート。我々の思想はいまだ未熟であり、ここから改訂（Refactoring）が始まる。
+
+## Optional
+
+2008年頃からの旧ブログ記事のアーカイブ。
+
+- [Hugoのバージョンを最新にした](https://tokiwatch.github.io/legacy/2018-01-19-hugo_update/) (2018-01-19)
+- [Hugoに移行](https://tokiwatch.github.io/legacy/2017-10-29-hugo/) (2017-10-29)
+- [リュックサックを買い直しました。](https://tokiwatch.github.io/legacy/2017-06-21-backpack/) (2017-06-21)
+- [github pageに再度移行](https://tokiwatch.github.io/legacy/2017-05-09-move-to-github-page/) (2017-05-09)
+- [マネジメントはクリエイティブな仕事か？](https://tokiwatch.github.io/legacy/2016-12-30-management-is-creative/) (2016-12-30)
+- [SSHパスフレーズがKeychainに保存されなくなったら](https://tokiwatch.github.io/legacy/2016-12-29-save-ssh-keyphrase-on-macosx/) (2016-12-29)
+- [私達の理論的アプローチ（再掲）](https://tokiwatch.github.io/legacy/2016-12-15-design-method/) (2016-12-15)
+- [リュックサック選びの基準](https://tokiwatch.github.io/legacy/2016-12-04-rucksack/) (2016-12-04)
+- [Octopressでサイトをsftpで公開](https://tokiwatch.github.io/legacy/2016-12-03-publish-via-sftp/) (2016-12-03)
+- [「助成という仕事」を読んで](https://tokiwatch.github.io/legacy/2016-12-03-the-insiders-guide-to-grantmaking/) (2016-12-03)
+- [MTDDC2016 CMS座談会のモデレータをしました](https://tokiwatch.github.io/legacy/2016-11-16-mtddc-cms-zadankai/) (2016-11-16)
+- [「科学の発見」を読んで](https://tokiwatch.github.io/legacy/2016-10-15-book-review/) (2016-10-15)
+- [リスクをとるのも練習](https://tokiwatch.github.io/legacy/2016-09-24-risk_take/) (2016-09-24)
+- [自分に嘘をつく](https://tokiwatch.github.io/legacy/2016-09-23-lyer/) (2016-09-23)
+- [優先順位をどうつけるのか？](https://tokiwatch.github.io/legacy/2016-09-10-how-manage-priority/) (2016-09-10)
+- [予定納税減額申請書](https://tokiwatch.github.io/legacy/2016-07-04-prepaid-tax/) (2016-07-04)
+- [リモートワーク、在宅勤務について思ったこと](https://tokiwatch.github.io/legacy/2016-06-23-remote-work/) (2016-06-23)
+- [blogをデプロイするまでの作業手順](https://tokiwatch.github.io/legacy/2015-12-12-deploy-memo/) (2015-12-12)
+- [移動](https://tokiwatch.github.io/legacy/2015-12-12-hello-world/) (2015-12-12)
+- [wgetの小技](https://tokiwatch.github.io/legacy/2012-07-17-5774795153469416129/) (2012-07-17)
+- [2012-07-09](https://tokiwatch.github.io/legacy/2012-07-09-6235933008739113590/) (2012-07-09)
+- [デザイン会社の営業](https://tokiwatch.github.io/legacy/2011-09-22-8554084637569397755/) (2011-09-22)
+- [blogの再開](https://tokiwatch.github.io/legacy/2011-09-18-7683475601622562706/) (2011-09-18)
+- [地震以降の1週間のまとめ(備忘録として)](https://tokiwatch.github.io/legacy/2011-03-19-1825018063762437730/) (2011-03-19)
+- [コンテンツでできる支援](https://tokiwatch.github.io/legacy/2011-03-13-2802032191509887958/) (2011-03-13)
+- [homebrewのgnuplotでAquatermを使う](https://tokiwatch.github.io/legacy/2011-02-12-8542365196640098223/) (2011-02-12)
+- [研究のイメージ](https://tokiwatch.github.io/legacy/2011-01-27-1142649260875921718/) (2011-01-27)
+- [つくばチャレンジ2010(番外編)](https://tokiwatch.github.io/legacy/2011-01-27-8250412059838484800/) (2011-01-27)
+- [Digital Oil Painting](https://tokiwatch.github.io/legacy/2011-01-27-55139456380201450/) (2011-01-27)
+- [ipadは紙](https://tokiwatch.github.io/legacy/2011-01-27-2041683400655520057/) (2011-01-27)
+- [ipad](https://tokiwatch.github.io/legacy/2011-01-27-2102097749464898557/) (2011-01-27)
+- [muttとGmailとのimapでの連携をofflineimapをつかって便利にする](https://tokiwatch.github.io/legacy/2011-01-27-5967701692953888939/) (2011-01-27)
+- [install googlecl (without MacPorts, Fink etc)](https://tokiwatch.github.io/legacy/2011-01-03-143240425536943628/) (2011-01-03)
+- [MacBookAirのちいさいほう](https://tokiwatch.github.io/legacy/2010-12-27-8535878018635868146/) (2010-12-27)
+- [質的研究法の入門ガイド](https://tokiwatch.github.io/legacy/2010-12-21-3821618277905712205/) (2010-12-21)
+- [Homebrewがすごい](https://tokiwatch.github.io/legacy/2010-12-21-7435420019475004765/) (2010-12-21)
+- [僕がTeXを使い始めた理由](https://tokiwatch.github.io/legacy/2010-02-22-195897258733982163/) (2010-02-22)
+- [Chrome for MacのExtensions](https://tokiwatch.github.io/legacy/2010-01-23-1162776185564400148/) (2010-01-23)
+- [論文の書き方](https://tokiwatch.github.io/legacy/2010-01-04-7666932205598003727/) (2010-01-04)
+- [(訂正)BloggerでProcessing.js](https://tokiwatch.github.io/legacy/2010-01-03-2591761322288816438/) (2010-01-03)
+- [デザインの流儀についてのメモ](https://tokiwatch.github.io/legacy/2010-01-03-1985571439169363609/) (2010-01-03)
+- [日経Web刊](https://tokiwatch.github.io/legacy/2010-01-03-7384574773149787457/) (2010-01-03)
+- [bloggerでProcessing.js](https://tokiwatch.github.io/legacy/2010-01-02-630616795923893552/) (2010-01-02)
+- [bloggerでjquery](https://tokiwatch.github.io/legacy/2010-01-02-2902937220399134647/) (2010-01-02)
+- [ScanSnap大作戦](https://tokiwatch.github.io/legacy/2010-01-02-4564439038235075071/) (2010-01-02)
+- [万年筆](https://tokiwatch.github.io/legacy/2010-01-02-1602843733233598205/) (2010-01-02)
+- [MTからBloggerへの移行手順](https://tokiwatch.github.io/legacy/2010-01-01-2067540163429098017/) (2010-01-01)
+- [謹賀新年とblogの移行](https://tokiwatch.github.io/legacy/2010-01-01-835004888776402565/) (2010-01-01)
+- [macportsにgauche0.90が反映された](https://tokiwatch.github.io/legacy/2009-12-24-1220245978161138279/) (2009-12-24)
+- [typepad.jp](https://tokiwatch.github.io/legacy/2009-12-22-161021824052952367/) (2009-12-22)
+- [grayscale](https://tokiwatch.github.io/legacy/2009-12-14-7290352937289559640/) (2009-12-14)
+- [鍋には・・・](https://tokiwatch.github.io/legacy/2009-12-13-873766834652452332/) (2009-12-13)
+- [アスペルガー症候群(幻冬社)](https://tokiwatch.github.io/legacy/2009-12-13-4942851675525972857/) (2009-12-13)
+- [stencil](https://tokiwatch.github.io/legacy/2009-12-09-7618578051128069796/) (2009-12-09)
+- [twitter研究会に行けなかった人のためのまとめ](https://tokiwatch.github.io/legacy/2009-12-07-9131103156876926157/) (2009-12-07)
+- [twitter研究会 ハッシュタグ](https://tokiwatch.github.io/legacy/2009-12-07-20985503820046681/) (2009-12-07)
+- [シンプルライフ](https://tokiwatch.github.io/legacy/2009-12-07-6491114482075359903/) (2009-12-07)
+- [国の政策について考えてみた。](https://tokiwatch.github.io/legacy/2009-12-06-5000076272649511820/) (2009-12-06)
+- [近況](https://tokiwatch.github.io/legacy/2009-12-06-3116873327555138174/) (2009-12-06)
+- [ノートパソコンを置いてみた](https://tokiwatch.github.io/legacy/2009-11-19-9219821421150836703/) (2009-11-19)
+- [2009-11-18](https://tokiwatch.github.io/legacy/2009-11-18-7029904812094714760/) (2009-11-18)
+- [子供載せ自転車](https://tokiwatch.github.io/legacy/2009-11-15-5224101162678367739/) (2009-11-15)
+- [事業仕分けについて、あるいは科学技術者として、](https://tokiwatch.github.io/legacy/2009-11-15-1324786377079319275/) (2009-11-15)
+- [公共事業仕分け対象リスト（のこぴぺ）](https://tokiwatch.github.io/legacy/2009-11-10-8517631404033297587/) (2009-11-10)
+- [幼稚園の選び方、あるいはここしばらくのアクセス傾向](https://tokiwatch.github.io/legacy/2009-11-05-5395691746104036520/) (2009-11-05)
+- [Snow LeopardでGaucheがやっと使えるように(using MacPorts) - Ehrenの日記](https://tokiwatch.github.io/legacy/2009-10-24-1407540347283808873/) (2009-10-24)
+- [MovableType5(beta)のMAMPへのインストール](https://tokiwatch.github.io/legacy/2009-10-18-3978979844428448922/) (2009-10-18)
+- [wikimediaへの提言の続き](https://tokiwatch.github.io/legacy/2009-10-13-3403768399308568496/) (2009-10-13)
+- [体力指向子育て](https://tokiwatch.github.io/legacy/2009-10-11-8353656669178844087/) (2009-10-11)
+- [VAIO Type X](https://tokiwatch.github.io/legacy/2009-10-09-8962624049024667699/) (2009-10-09)
+- [MacPortsのpTeXは全部入り](https://tokiwatch.github.io/legacy/2009-10-09-3034202863218204052/) (2009-10-09)
+- [幼稚園選び](https://tokiwatch.github.io/legacy/2009-10-05-82535332915717588/) (2009-10-05)
+- [オリンピック落選](https://tokiwatch.github.io/legacy/2009-10-04-5189763504271624750/) (2009-10-04)
+- [IDEO way (2)](https://tokiwatch.github.io/legacy/2009-10-01-5745082707627010584/) (2009-10-01)
+- [つくばチャレンジ2009の傾向と対策（取材用メモ）（追記）](https://tokiwatch.github.io/legacy/2009-09-25-3305806815624183782/) (2009-09-25)
+- [wikimediaへの提案](https://tokiwatch.github.io/legacy/2009-09-24-7058929899132025281/) (2009-09-24)
+- [歴史](https://tokiwatch.github.io/legacy/2009-09-24-5156842157279001037/) (2009-09-24)
+- [理解の物語あるいは似非科学の科学性](https://tokiwatch.github.io/legacy/2009-09-24-1615157538856429244/) (2009-09-24)
+- [Sep.11](https://tokiwatch.github.io/legacy/2009-09-12-2408494266147503650/) (2009-09-12)
+- [東京応援少女](https://tokiwatch.github.io/legacy/2009-09-04-1746004179686636605/) (2009-09-04)
+- [IDEO way (1)](https://tokiwatch.github.io/legacy/2009-09-03-4358360978943097112/) (2009-09-03)
+- [民主党政権下における科学技術政策についての予備知識](https://tokiwatch.github.io/legacy/2009-09-01-4091789062435774760/) (2009-09-01)
+- [免責事項等](https://tokiwatch.github.io/legacy/2009-08-31-9206843753116483547/) (2009-08-31)
+- [はてな日記インポート完了](https://tokiwatch.github.io/legacy/2009-08-31-3951034907383151794/) (2009-08-31)
+- [つくばチャレンジ(その1)](https://tokiwatch.github.io/legacy/2009-08-31-3827518878785093589/) (2009-08-31)
+- [開設](https://tokiwatch.github.io/legacy/2009-08-31-5861314597283414344/) (2009-08-31)
+- [curlによるtumblrへのアクセス](https://tokiwatch.github.io/legacy/2009-08-08-3597248648833998380/) (2009-08-08)
+- [天才](https://tokiwatch.github.io/legacy/2009-06-22-4609193517969555887/) (2009-06-22)
+- [眼鏡](https://tokiwatch.github.io/legacy/2009-06-19-2058630636526062479/) (2009-06-19)
+- [スパコン開発は宮大工と同じ](https://tokiwatch.github.io/legacy/2009-05-16-2249968583639184491/) (2009-05-16)
+- [VirtualBox LVM](https://tokiwatch.github.io/legacy/2009-04-26-4550005134965084210/) (2009-04-26)
+- [SUN+ORACLE](https://tokiwatch.github.io/legacy/2009-04-22-2194289868380784997/) (2009-04-22)
+- [Ubuntu Server for VirtualBox](https://tokiwatch.github.io/legacy/2009-04-18-7835760711943558166/) (2009-04-18)
+- [iworksのライセンス購入の手続きについて](https://tokiwatch.github.io/legacy/2009-04-10-5786723340503020999/) (2009-04-10)
+- [ちょっと違うんじゃないかな。](https://tokiwatch.github.io/legacy/2009-04-07-2413839767634487181/) (2009-04-07)
+- [Perlのインタラクティブ環境](https://tokiwatch.github.io/legacy/2009-04-02-2288892323619887658/) (2009-04-02)
+- [Scilab5 MacOSX版](https://tokiwatch.github.io/legacy/2009-03-28-254487627607576573/) (2009-03-28)
+- [Dropboxへの既存ディレクトリの追加](https://tokiwatch.github.io/legacy/2009-03-20-5329298881946773235/) (2009-03-20)
+- [Dropbox と vim](https://tokiwatch.github.io/legacy/2009-03-14-2719800193439849699/) (2009-03-14)
+- [イベントのご案内](https://tokiwatch.github.io/legacy/2009-03-13-4356853791426732794/) (2009-03-13)
+- [しつけ](https://tokiwatch.github.io/legacy/2009-03-07-1865734670600735003/) (2009-03-07)
+- [主語と述語](https://tokiwatch.github.io/legacy/2009-03-05-3368950349196507243/) (2009-03-05)
+- [D21HWの設定ではまる(MacOSX)](https://tokiwatch.github.io/legacy/2009-03-04-5112851465791859806/) (2009-03-04)
+- [個性と人格](https://tokiwatch.github.io/legacy/2009-03-01-5183607177427201009/) (2009-03-01)
+- [もうぐったり](https://tokiwatch.github.io/legacy/2009-02-28-4091487683735601419/) (2009-02-28)
+- [それは大学の先生の仕事か?](https://tokiwatch.github.io/legacy/2009-02-26-2209495227461329424/) (2009-02-26)
+- [blogのバックアップ](https://tokiwatch.github.io/legacy/2009-02-21-7454460153349063209/) (2009-02-21)
+- [Why VIM?](https://tokiwatch.github.io/legacy/2009-02-21-1413999313551349458/) (2009-02-21)
+- [論文の数式](https://tokiwatch.github.io/legacy/2009-02-21-5561043144090822059/) (2009-02-21)
+- [身軽さ](https://tokiwatch.github.io/legacy/2009-02-18-1623429990304099237/) (2009-02-18)
+- [Max/MSPによる計測(追記あり)](https://tokiwatch.github.io/legacy/2009-02-12-2443380055388419830/) (2009-02-12)
+- [技術者倫理](https://tokiwatch.github.io/legacy/2009-02-11-3251117842935705475/) (2009-02-11)
+- [教育方針](https://tokiwatch.github.io/legacy/2009-02-09-3001922104747234721/) (2009-02-09)
+- [StarSuite](https://tokiwatch.github.io/legacy/2009-02-07-7123259775220696403/) (2009-02-07)
+- [機械翻訳と上手に対話する方法](https://tokiwatch.github.io/legacy/2009-01-31-3367215602680618107/) (2009-01-31)
+- [MacPorts上のptex](https://tokiwatch.github.io/legacy/2009-01-27-2438462640437955727/) (2009-01-27)
+- [vim+python](https://tokiwatch.github.io/legacy/2009-01-18-6435110434910549201/) (2009-01-18)
+- [gauche-twitter 0.1 RC1公開準備](https://tokiwatch.github.io/legacy/2009-01-02-5850486531128881190/) (2009-01-02)
+- [数学的思考](https://tokiwatch.github.io/legacy/2009-01-02-219134350656215536/) (2009-01-02)
+- [goshでreadline](https://tokiwatch.github.io/legacy/2008-12-31-2173314637199867810/) (2008-12-31)
+- [2008-12-31](https://tokiwatch.github.io/legacy/2008-12-31-2652174834624844008/) (2008-12-31)
+- [goshでreadline](https://tokiwatch.github.io/legacy/2008-12-30-3075395620059887245/) (2008-12-30)
+- [test](https://tokiwatch.github.io/legacy/2008-11-25-6911510360483322003/) (2008-11-25)
+- [つくばチャレンジ2008](https://tokiwatch.github.io/legacy/2008-11-20-5848707101852472849/) (2008-11-20)
+- [機密文書](https://tokiwatch.github.io/legacy/2008-11-16-1161820189788755413/) (2008-11-16)
+- [Public Media 2.0](https://tokiwatch.github.io/legacy/2008-11-05-685641326463628510/) (2008-11-05)
+- [Macosx上のVirtualBoxのゲストOSへのssh接続](https://tokiwatch.github.io/legacy/2008-10-22-120382101486075940/) (2008-10-22)
+- [Google Docからのテスト](https://tokiwatch.github.io/legacy/2008-10-20-4141397128708483408/) (2008-10-20)
+- [結婚式](https://tokiwatch.github.io/legacy/2008-10-20-7211997960301498954/) (2008-10-20)
+- [Softbankモバイル](https://tokiwatch.github.io/legacy/2008-10-20-5360537994582028751/) (2008-10-20)
+- [携帯からの投稿のテスト](https://tokiwatch.github.io/legacy/2008-09-28-24067395936682857/) (2008-09-28)
+- [iPhone(解釈編)](https://tokiwatch.github.io/legacy/2008-09-15-7114951513853575033/) (2008-09-15)
+- [iPhone(購入編)](https://tokiwatch.github.io/legacy/2008-09-15-915042939883523135/) (2008-09-15)
+- [skk](https://tokiwatch.github.io/legacy/2008-09-13-3617664017656858366/) (2008-09-13)
+- [つくばチャレンジ(その1)](https://tokiwatch.github.io/legacy/2008-09-07-4298546351553494187/) (2008-09-07)
+- [2008-09-07](https://tokiwatch.github.io/legacy/2008-09-07-2797012326953188300/) (2008-09-07)
+- [Open ID](https://tokiwatch.github.io/legacy/2008-01-23-3611000512590128496/) (2008-01-23)
